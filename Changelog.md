@@ -1,3 +1,4 @@
-# 0.1.0
+# 0.1.0 (in development)
 
-- Initial version
+- 仮想マシンの見積もり
+- 物理マシンの見積もり
